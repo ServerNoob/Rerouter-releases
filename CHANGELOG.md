@@ -1,6 +1,6 @@
 # Changelog
 
-## 27.0
+## 1.0.0
 
 The first release of Rerouter: choose where every app's sound plays and which microphone it hears, with a full volume mixer built in.
 
