@@ -18,7 +18,7 @@ A per-app audio router and volume mixer for Windows.
 ## Requirements
 
 - Windows 10 (version 2004 or later) or Windows 11, 64-bit. Rerouter is for Windows PCs only.
-- [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Windows offers to install it the first time you open Rerouter if it's missing.
+- Nothing else to install.
 
 ## Updating
 
